@@ -222,7 +222,7 @@ Previous versions remain part of the project history, while **StepperTune Profes
 - Supported Bambu Lab printer
 
 ---
-
+<!--
 ## Free Activation
 
 StepperTune Professional requires an activation code.
@@ -239,7 +239,7 @@ After submitting an activation request, please allow some time for a response. R
 > The activation system exists only to protect the project and its distribution.
 
 ---
-
+-->
 ## Disclaimer
 
 StepperTune Professional is an independent project and is not an official Bambu Lab product.
